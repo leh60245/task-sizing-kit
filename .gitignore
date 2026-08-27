@@ -1,0 +1,5 @@
+# local analysis outputs — never commit raw PR titles or branch names
+/data/
+*.csv
+*.jsonl
+.env
