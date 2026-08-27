@@ -26,6 +26,7 @@ P50 차이는 어떤 결정도 안 바꾸지만 "오늘 안에 안 끝날 확률
 | [docs/baseline-my-career-ai.md](docs/baseline-my-career-ai.md) | 수치편 — 그 프로젝트의 하루 용량·판정 규칙집·배수. 프로젝트마다 새로 쓴다 |
 | [docs/design/2026-08-27-findings.md](docs/design/2026-08-27-findings.md) | 조사 결과 — 무엇이 실패했고 무엇이 살아남았나 |
 | [docs/design/2026-08-27-design.md](docs/design/2026-08-27-design.md) | 원설계 (⛔ §5-§7 폐기, 배너 참조) — 지우지 않고 남긴다 |
+| [tools/](tools/) | 측정 스크립트 — 수치 재현과 새 프로젝트 기준선 측정. 재현 안 되는 부분도 명시 |
 
 ## 세 줄 요약
 
